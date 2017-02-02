@@ -8,7 +8,7 @@
     "platformName": "iOS",  
     "platformVersion": "10.2",  
     "deviceName": "iPhone 7 Plus", 
-    "app": "recme.appへのフルパス" 
+    "app": "アプリのフルパス" 
 }
 ```
 
