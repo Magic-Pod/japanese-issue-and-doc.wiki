@@ -27,7 +27,7 @@
 
 ### テスト実行用package.json
 
-https://drive.google.com/drive/u/0/folders/0Bw8Cp5dU8i3mRDRHbW83S0o5UG8
+https://drive.google.com/file/d/0Bw8Cp5dU8i3maXROTEcxX1lMWjg/view?usp=sharing
 
 ### Magic Pod Desktopのコマンドライン実行
 
