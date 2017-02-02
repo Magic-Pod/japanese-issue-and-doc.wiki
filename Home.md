@@ -29,6 +29,10 @@
 
 https://drive.google.com/file/d/0Bw8Cp5dU8i3maXROTEcxX1lMWjg/view?usp=sharing
 
+### スライド
+
+https://drive.google.com/file/d/0Bw8Cp5dU8i3mQldSTTRqb3c1ZXM/view?usp=sharing
+
 ### Magic Pod Desktopのコマンドライン実行
 
 `Magic-Pod-Desktop.app/Contents/MacOS/command.sh run`
