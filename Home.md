@@ -1,0 +1,30 @@
+# Magic Pod 各種情報
+
+### iOS10.2 + シミュレータのCapabilitiesサンプル
+
+```javascript
+{   
+    "automationName": "XCUITest",  
+    "platformName": "iOS",  
+    "platformVersion": "10.2",  
+    "deviceName": "iPhone 7 Plus", 
+    "app": "recme.appへのフルパス" 
+}
+```
+
+### AndroidのCapabilitiesサンプル
+
+```javascript
+{  
+    "platformName": "Android",  
+    "deviceName": "Android",  
+    "appPackage":"…..",  
+    "appActivity": "…"
+}
+```
+
+- appPackageとappActivityを知るには、アプリを開いた状態で `adb shell dumpsys activity` し、スタックトレースを見ていく。
+
+### Magic Pod Desktopのコマンドライン実行
+
+`Magic-Pod-Desktop.app/Contents/MacOS/command.sh run`
