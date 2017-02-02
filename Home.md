@@ -25,6 +25,10 @@
 
 - appPackageとappActivityを知るには、アプリを開いた状態で `adb shell dumpsys activity` し、スタックトレースを見ていく。
 
+### テスト実行用package.json
+
+https://drive.google.com/drive/u/0/folders/0Bw8Cp5dU8i3mRDRHbW83S0o5UG8
+
 ### Magic Pod Desktopのコマンドライン実行
 
 `Magic-Pod-Desktop.app/Contents/MacOS/command.sh run`
