@@ -2,6 +2,8 @@
 
 Dalvik Debug Monitor(ddms)を使用します。
 
+![ddms](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/ddms.png)
+
 - Appiumに必要なAndroid環境の設定ができていれば、Android SDKの場所(ANDROID_HOMEの場所)の下に`tools/ddms`があるはずなので、コマンドラインから`<ANDROID_HOMEの場所>/tools/ddms`で起動します。
 - 起動したら、実機をUSBでつなぎます。ddmsの画面に図の1のように端末が表示されるのでダブクリックします。
 - 端末ログのフィルターに`tag:ActivityManager`と入力します。(図の2)
