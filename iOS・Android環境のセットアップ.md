@@ -32,7 +32,7 @@ Xcodeをインストール後、MacのLaunchpadからターミナルを開き、
 1. Xcodeでアプリのプロジェクトを開きます。
 1. ビルド対象を適当なiOSシミュレータに変更します。(図2の **[1]** )
 1. ビルドを行います。(図2の **[2]** )
-1/ ビルドが成功すると、Productsフォルダの下にappファイルが生成されています。(図2の **[3]** )
+1. ビルドが成功すると、Productsフォルダの下にappファイルが生成されています。(図2の **[3]** )
 1. ファイルを右クリックして「Show in Finder」を選択すると、appファイルのある場所を開くことができます。(図2の **[4]** )
 
 ![appファイルの生成・取得](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/GenerateApp.png)
