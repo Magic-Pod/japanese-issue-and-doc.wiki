@@ -7,6 +7,8 @@
 - [こちらの手順](https://github.com/Magic-Pod/japanese-issue-and-doc/wiki/iOS%E3%83%BBAndroid%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97#java8)に従い、Java8をインストールします。
 - 続いて、[Jenkinsをインストールして使ってみよう](http://www.buildinsider.net/enterprise/jenkins/001)の記事に従い、JenkinsをMac PC上にセットアップします。
   - 記事の内容に従い、「管理者パスワードの入力」「推奨プラグインのインストール」「初期ユーザー登録」を行ってください。図1の画面が表示されます。
-  - さらに、同じ記事の[「実行してみよう」](http://www.buildinsider.net/enterprise/jenkins/001#firstrunjenkins)のセクションに従い、「Jobの登録」と「Jobの実行」を行ってみてください。うまくいけば、セットアップは正常に完了しています。
+  - さらに、同じ記事の[「実行してみよう」](http://www.buildinsider.net/enterprise/jenkins/001#firstrunjenkins)のセクションに従い、「Jobの登録」と「Jobの実行」を行ってみてください。何も問題がでなければ、セットアップは成功です。
 
+![Jenkinsの起動画面](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/JenkinsWelcome.png)
 
+図1 Jenkinsの起動画面
