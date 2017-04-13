@@ -2,16 +2,11 @@
 
 ここでは、CI(継続的インテグレーション)ツールJenkinsを使って、テストを定期的に実行する方法を説明します。Magic Podのテストの実行にはMac PCが必要なので、今回はMac PC上に手軽にJenkinsをセットアップする方法を説明します。
 
-# Java8のインストール
+# セットアップ
 
-[こちら](https://github.com/Magic-Pod/japanese-issue-and-doc/wiki/iOS%E3%83%BBAndroid%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97#java8)の手順に従い、Java8をインストールしてください。
+- [こちらの手順](https://github.com/Magic-Pod/japanese-issue-and-doc/wiki/iOS%E3%83%BBAndroid%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97#java8)に従い、Java8をインストールします。
+- 続いて、[Jenkinsをインストールして使ってみよう](http://www.buildinsider.net/enterprise/jenkins/001)の記事に従い、JenkinsをMac PC上にセットアップします。
+  - 記事の内容に従い、「管理者パスワードの入力」「推奨プラグインのインストール」「初期ユーザー登録」を行ってください。図1の画面が表示されます。
+  - さらに、同じ記事の[「実行してみよう」](http://www.buildinsider.net/enterprise/jenkins/001#firstrunjenkins)のセクションに従い、「Jobの登録」と「Jobの実行」を行ってみてください。うまくいけば、セットアップは正常に完了しています。
 
-# Jenkinsのダウンロード
-
-1. [Jenkinsのダウンロードサイト](https://jenkins.io/download/)から、「Long-term Support」の「Generic Java package(.war)」をダウンロードします。(実用上は「Mac OS X」のパッケージをダウンロードする方が良いですが、今回は環境の汚れない手軽な方法を使います。)
-1. ダウンロードしたjenkins.warファイルを適当なディレトリに配置し、MacのLaunchpadからターミナルを開いてファイルを置いたディレクトリに移動します。たとえばデスクトップの場合、`cd ~/Desktop`というコマンドで移動可能です(図1)。
-1. 移動後、`java -jar jenkins.war`を実行すると、Jenkinsが起動します(図1)。
-1. ブラウザからhttp://localhost:8080 にアクセスすると、Jenkinsの画面が開きます。
-
-TODO 図1
 
