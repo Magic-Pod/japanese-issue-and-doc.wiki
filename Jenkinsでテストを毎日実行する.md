@@ -79,3 +79,17 @@ Magic Pod DesktopがインストールされたPCには`/Users/<ユーザー名>
 
 # ビルド後の処理「JUnitテスト結果の集計」の追加
 
+同様に、 「ビルド後の処理」から「JUnitテスト結果の集計」を選んで追加し、図4のように「テスト結果XML」に`magic-pod-work/*.xml`と記述します(workDirを別の場所にしている場合は、その場所に応じたパスを指定してください)。
+
+
+![「JUnitテスト結果の集計」の設定](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/PostBuildsetting.png)
+
+図4 「JUnitテスト結果の集計」の設定
+
+# JOBの実行
+
+設定を保存し、JOBを実行してみてください。JOBが完了すると、結果画面にテストごとの結果へのリンクが作成されます(図5)。
+
+![テスト結果へのリンク](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/JenkinsTestResult.png)
+
+図5 テスト結果へのリンク
