@@ -29,12 +29,13 @@
 
 テスト実行に必要な設定ファイルmagic_pod_config.jsonを編集します。
 
-- Magic Pod DesktopがインストールされたPCには`/Users/<ユーザー名>/Library/Application Support/magic_pod_desktop/magic_pod_config.json`があるので、これを適当な場所にコピーし、ファイルをテキストエディタで開いて以下のように変更します。
-  - 「workDir」の値を"magic-pod-work"に変更します。これで、一時ファイルを配置する作業ディレクトリが「magic-pod-work」(現在ディレクトリからの相対パス)になります。
-  - 「testNumber」の値を""にします。これでプロジェクトの全てのテストが実行されます。
-  - 「xmlTestOutput」の値をtrueにします。これで、テスト結果が、Jenkinsが読み込むためのXMLファイルとして作業ディレクトリに出力されます。
-  - appファイルまたはapkファイルを指定してテスト実行している場合、「capabilities」の「app」に絶対パスで指定された場所に、appファイルまたはapkファイルを配置してください。
-  - 設定ファイル内では、${HOME}のようにして環境変数の値を参照することができます。appファイル、apkファイル、workDirのパスは、環境変数を使って指定するのがおすすめです。
+Magic Pod DesktopがインストールされたPCには`/Users/<ユーザー名>/Library/Application Support/magic_pod_desktop/magic_pod_config.json`があるので、これを適当な場所にコピーし、ファイルをテキストエディタで開いて次のように変更します。
+
+- 「workDir」の値を"magic-pod-work"に変更します。これで、一時ファイルを配置する作業ディレクトリが「magic-pod-work」(現在ディレクトリからの相対パス)になります。
+- 「testNumber」の値を""にします。これでプロジェクトの全てのテストが実行されます。
+- 「xmlTestOutput」の値をtrueにします。これで、テスト結果が、Jenkinsが読み込むためのXMLファイルとして作業ディレクトリに出力されます。
+- appファイルまたはapkファイルを指定してテスト実行している場合、「capabilities」の「app」に絶対パスで指定された場所に、appファイルまたはapkファイルを配置してください。
+- 設定ファイル内では、${HOME}のようにして環境変数の値を参照することができます。appファイル、apkファイル、workDirのパスは、環境変数を使って指定するのがおすすめです。
 
 設定ファイルの例は図1の通りです。
 
@@ -64,4 +65,17 @@
 
 # ビルド手順「シェルの実行」の追加
 
-作成したJobの「設定」をクリックして設定画面に移動し、
+作成したJobの「設定」をクリックして設定画面に移動し、「ビルド手順の追加」から「シェルの実行」を選択して追加します(図2)。
+
+追加したら、「シェルスクリプト」の欄に`"<Magic Pod Desktop.app へのパス>/Contents/MacOS/command.sh" run --magic_pod_config=<magic_pod_config.jsonへのパス>`のようにスクリプトを記述します(図3)。
+
+![「シェルの実行」の追加](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/AddShellExec.png)
+
+図2 「シェルの実行」の追加
+
+![「シェルスクリプト」の設定](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/BuildSetting.png)
+
+図3 「シェルスクリプト」の設定
+
+# ビルド後の処理「JUnitテスト結果の集計」の追加
+
