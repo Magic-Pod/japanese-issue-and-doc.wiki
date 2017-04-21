@@ -99,3 +99,24 @@ Magic Pod DesktopがインストールされたPCには`/Users/<ユーザー名>
 ![テスト結果へのリンク](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/JenkinsTestResult.png)
 
 図5 テスト結果へのリンク
+
+# テスト結果のメール・チャット通知
+
+テストの実行結果は、メールやSlackなどのチャットで通知することができます。
+
+メール通知を行うには、[Jenkinsでビルドが失敗したらGmailに通知する方法](http://blog.kakakikikeke.tk/2014/04/jenkinsgmail.html)の手順に従い、「メールサーバの設定」と「ジョブ側の設定」を行ってください。これで、テスト失敗時にメールが送信されるようになります。
+
+Slackへの通知を行うには、[Jenkinsのビルド結果をSlackに通知させる](http://qiita.com/unsoluble_sugar/items/a42795d108624fcd02d4)の手順に従いSlackとJenkinsの設定を行ってください。
+
+# テストを定期的に実行する
+
+テストを定期的に実行するには、[Jenkinsでジョブを定期的に実行する](http://confrage.jp/jenkins%E3%81%A7%E3%82%B8%E3%83%A7%E3%83%96%E3%82%92%E5%AE%9A%E6%9C%9F%E7%9A%84%E3%81%AB%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B/)の設定を行ってください。
+
+例えば毎日12時頃にテストを実行したいなら、「スケジュール」に`H 12 * * *`と記載すれば良いでしょう。
+
+# さらなる改善
+
+ここで紹介した設定は、ごく基本的なものです。本格的な運用にあたっては、以下のようなさらなる改善が考えられます。
+
+- Jenkinsサーバに固定IPを割り当てて、社内の誰でも見られるように
+- Jenkinsの「拡張E-mail通知」の機能を使い、さらにメール送信の方法を細かく指定
