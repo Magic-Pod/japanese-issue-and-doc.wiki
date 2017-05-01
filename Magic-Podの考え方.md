@@ -7,13 +7,19 @@
 
 例えば図1のような、3つの画面で構成されるテスト用アプリがある場合(妙な構成のアプリだと思ったかもしれませんが、そこは目をつむってください。)、あらかじめ3画面の画面情報をアップロードしておき、各テストからは図2のように同じ画面定義を参照するようにします。
 
+![アプリの画面構成](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/concept/TestAppScreenTransit.png)
+
 図1 アプリの画面構成
+
+![アプリの画面定義を各テストから参照する](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/concept/SharedScreenCapture.png)
 
 図2 アプリの画面定義を各テストから参照する
 
 新しいテストを作るたびに画面をアップロードするのは手間がかかるので、画面情報は複数のテスト間で共有して使うようにしましょう。
 
 さらに、画面情報をテスト間で共有していれば、画面のUIが変わった時のテスト修正も簡単です。例えば「情報」画面のUIに変更が入ったとしましょう。その場合は、図3のように「上書きアップロード」の機能を使うことで、Magic Pod上の画面情報の内容を簡単に更新することができます。
+
+![「情報」画面の上書きアップロード](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/concept/ImageOverwrite.png)
 
 図3 「情報」画面の上書きアップロード
 
@@ -29,6 +35,8 @@
 
 まずは、図4のような簡単な画面遷移図を、Excelでも手書きでもよいので作成してみてください。テストで使う範囲の画面だけで構いませんし、いくつか抜け漏れがあってもひとまず問題ありません。まずは書いてみてください。
 
+![簡単な画面遷移図の例](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/concept/SimpleScreenTransit.png)
+
 図4 簡単な画面遷移図の例
 
 もし開発資料として画面遷移図があるなら、そちらを使いましょう。開発資料に従えば、より分かりやすく、メンテナンスしやすいテストが作れます。
@@ -40,6 +48,8 @@
 ### 3. 画面遷移図を見ながら、Magic Podに画面情報をアップロードする
 
 考えが固まったら、[Magic Podの画面キャプチャ取得の機能](https://github.com/Magic-Pod/japanese-issue-and-doc/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%82%AC%E3%82%A4%E3%83%89#%E7%AB%AF%E6%9C%AB%E3%81%AE%E7%94%BB%E9%9D%A2%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3%E3%82%92%E5%8F%96%E5%BE%97)を使って、画面遷移図に出てくる画面を1枚ずつアップロードしていきましょう。アップロードした画面は、どの画面か分かりやすいよう名前を変更しておきましょう(図5)。
+
+![画面キャプチャの名前変更](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/concept/ChangeScreenName.png)
 
 図5 画面キャプチャの名前変更
 
