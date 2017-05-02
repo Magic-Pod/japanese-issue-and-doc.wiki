@@ -55,21 +55,25 @@ Macであれば最初からJava8がインストールされているはずです
 
 ### Android SDK一式(tools, platform-tools, build-tools, API)
 
-Androidの開発キットです。Android Studioをインストールして初回起動を行えばAndroid SDKがインストールできるので、この手順が簡単です。
+Androidの開発キットです。Android SDKをインストールするには、Android Studioをインストールして初回起動を行う方法が簡単です。
 
-1. [ダウンロードサイト](https://developer.android.com/studio/index.html)からAndroid Studioをダウンロードし、インストールを行います。
-1. インストールが完了したらAndroid Studioを一度起動します。
-1. すると図4の画面になるので「Standard」の構成を選びます。
-1. 図5の標準の構成でAndroid SDKのインストールを行います。
-1. インストールが完了し、図6の画面が表示されたらAndroid SDKのインストールは成功です。
+まず、[ダウンロードサイト](https://developer.android.com/studio/index.html)からAndroid Studioをダウンロードし、インストールを行います。インストールが完了後、Android Studioを起動すると図4の画面になるので「Standard」の構成を選びます。
 
 ![Android SDKのインストール(「Standard」を選択)](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/AndroidSDK1.png)
 
 図4 Android SDKのインストール(「Standard」を選択)
 
+<br><br>
+
+続いて、図5の標準の構成でAndroid SDKのインストールを行います。
+
 ![Android SDKのインストール(インストール構成)](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/AndroidSDK2.png)
 
 図5 Android SDKのインストール(インストール構成)
+
+<br><br>
+
+インストールが完了し、図6の画面が表示されたらAndroid SDKのインストールは成功です。
 
 ![Android SDKのインストール(完了画面)](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/AndroidSDK3.png)
 
