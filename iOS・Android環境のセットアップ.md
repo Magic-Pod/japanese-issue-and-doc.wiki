@@ -55,7 +55,7 @@ Macであれば最初からJava8がインストールされているはずです
 
 ### Android SDK一式(tools, platform-tools, build-tools, API)
 
-Androidの開発キットです。Android SDKをインストールするには、Android Studioをインストールして初回起動を行う方法が簡単です。
+Androidの開発キットです。Android SDKをインストールするには、Android Studioを利用する方法が簡単です。
 
 まず、[ダウンロードサイト](https://developer.android.com/studio/index.html)からAndroid Studioをダウンロードし、インストールを行います。インストールが完了後、Android Studioを起動すると図4の画面になるので「Standard」の構成を選びます。
 
@@ -81,13 +81,9 @@ Androidの開発キットです。Android SDKをインストールするには�
 
 ### Android端末
 
-適当なAndroid端末を用意し、以下の手順で開発者向けの設定をONにしておいてください。
+Android端末を用意し、開発者向けの設定をONにする必要があります。
 
-1. Android端末の「設定」アプリ(図7)から「端末情報」を選択し、「ビルド番号」(図8)を7回連続でタップします。
-1. すると「設定」の一覧に「開発者向けオプション」(図9)が表示されるので、移動します。
-1. 移動先で、「開発者向けオプション」「スリープモードにしない」「USBデバッグ」の3つの設定をONにしておいてください。
-
-難しい場合は、[こちら](http://www.atmarkit.co.jp/ait/articles/1602/19/news044.html)の記事が参考になります。
+まず、Android端末の「設定」アプリ(図7)から「端末情報」を選択し、「ビルド番号」(図8)を7回連続でタップします。
 
 ![「設定」アプリ](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/SettingApp.png)
 
@@ -96,6 +92,12 @@ Androidの開発キットです。Android SDKをインストールするには�
 ![「端末情報」の「ビルド番号」](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/buildNumber.png)
 
 図8 「端末情報」の「ビルド番号」
+
+<br><br>
+
+すると「設定」の一覧に「開発者向けオプション」(図9)が表示されるので、移動します。移動先で、「開発者向けオプション」「スリープモードにしない」「USBデバッグ」の3つの設定をONにしておいてください。
+
+難しい場合は、[こちら](http://www.atmarkit.co.jp/ait/articles/1602/19/news044.html)の記事が参考になります。
 
 ![「設定」の「開発者向けオプション」](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/DevOpt.png)
 
