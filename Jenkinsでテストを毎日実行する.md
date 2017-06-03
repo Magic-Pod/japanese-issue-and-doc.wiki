@@ -33,72 +33,38 @@ Jenkinsと同じMac PCにMagic Pod Desktopを配置し、右クリックして�
 
 # 設定ファイルの編集
 
-テスト実行に必要な設定ファイルmagic_pod_config.jsonを編集します。
-
-Magic Pod DesktopがインストールされたPCには`/Users/<ユーザー名>/Library/Application Support/magic_pod_desktop/magic_pod_config.json`があるので、これを適当な場所にコピーし、ファイルをテキストエディタで開いて次のように変更します。
-
-- 「workDir」の値を"magic-pod-work"に変更します。これで、一時ファイルを配置する作業ディレクトリが「magic-pod-work」(現在ディレクトリからの相対パス)になります。
-- 「testNumber」の値を""にします。これでプロジェクトの全てのテストが実行されます。
-- 「xmlTestOutput」の値をtrueにします。これで、テスト結果が、Jenkinsが読み込むためのXMLファイルとして作業ディレクトリに出力されます。
-- appファイルまたはapkファイルを指定してテスト実行している場合、「capabilities」の「app」に絶対パスで指定された場所に、appファイルまたはapkファイルを配置してください。
-- 設定ファイル内では、${HOME}のようにして環境変数の値を参照することができます。appファイル、apkファイル、workDirのパスは、環境変数を使って指定するのがおすすめです。
-
-設定ファイルの例は図1の通りです。
-
-```
-{
-  "owner": "MyOrg",
-  "project": "MyProject",
-  "capabilities": {
-    "platformName": "iOS",
-    "platformVersion": "10.3",
-    "deviceName": "iPhone 7 Plus",
-    "app": "${HOME}/magic_pod_demo_app.app",
-    "automationName": "XCUITest"
-  },
-  "xmlTestOutput": true,
-  "externalAppium": false,
-  "debug": false,
-  "serverUrl": "https://magic-pod.com",
-  "workDir": "magic-pod-work",
-  "testNumber": "",
-  "envVars": [],
-  "appiumServerUrl": ""
-}
-```
-
-図1 magic_pod_config.jsonの例
+[こちら](http://www.trident-qa.com/batch-test-run/#sec2_1)に従い、テスト実行に必要な設定ファイルmagic_pod_config.jsonを編集します。この際に、「xmlTestOutput」の値をtrueにします。これで、テスト結果が、Jenkinsが読み込むためのXMLファイルとして作業ディレクトリに出力されます。
 
 # ビルド手順「シェルの実行」の追加
 
-作成したJobの「設定」をクリックして設定画面に移動し、「ビルド手順の追加」から「シェルの実行」を選択して追加します(図2)。
+作成したJobの「設定」をクリックして設定画面に移動し、「ビルド手順の追加」から「シェルの実行」を選択して追加します(図3)。
 
-追加したら、「シェルスクリプト」の欄に`"<Magic Pod Desktop.app へのパス>/Contents/MacOS/command.sh" run --magic_pod_config=<magic_pod_config.jsonへのパス>`のようにスクリプトを記述します(図3)。
+追加したら、「シェルスクリプト」の欄に`"<Magic Pod Desktop.app へのパス>/Contents/MacOS/command.sh" run --magic_pod_config=<magic_pod_config.jsonへのパス>`のようにスクリプトを記述します(図4)。
 
 ![「シェルの実行」の追加](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/AddShellExec.png)
 
-図2 「シェルの実行」の追加
+図3 「シェルの実行」の追加
 
 ![「シェルスクリプト」の設定](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/BuildSetting.png)
 
-図3 「シェルスクリプト」の設定
+図4 「シェルスクリプト」の設定
 
 # ビルド後の処理「JUnitテスト結果の集計」の追加
 
-同様に、 「ビルド後の処理」から「JUnitテスト結果の集計」を選んで追加し、図4のように「テスト結果XML」に`magic-pod-work/*.xml`と記述します(workDirを別の場所にしている場合は、その場所に応じたパスを指定してください)。
+同様に、 「ビルド後の処理」から「JUnitテスト結果の集計」を選んで追加し、図5のように「テスト結果XML」に`magic-pod-work/*.xml`と記述します(workDirを別の場所にしている場合は、その場所に応じたパスを指定してください)。
 
 
 ![「JUnitテスト結果の集計」の設定](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/PostBuildsetting.png)
 
-図4 「JUnitテスト結果の集計」の設定
+図5 「JUnitテスト結果の集計」の設定
 
 # JOBの実行
 
-設定を保存し、JOBを実行してみてください。JOBが完了すると、結果画面にテストごとの結果へのリンクが作成されます(図5)。
+設定を保存し、JOBを実行してみてください。JOBが完了すると、結果画面にテストごとの結果へのリンクが作成されます(図6)。
 
 ![テスト結果へのリンク](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/JenkinsTestResult.png)
 
-図5 テスト結果へのリンク
+図6 テスト結果へのリンク
 
 # テスト結果のメール・チャット通知
 
