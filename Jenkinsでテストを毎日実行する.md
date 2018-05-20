@@ -70,7 +70,7 @@ Jenkinsと同じMac PCにMagic Pod Desktopを配置し、右クリックして�
 
 テストの実行結果は、メールやSlackなどのチャットで通知することができます。
 
-メール通知を行うには、[Jenkinsでビルドが失敗したらGmailに通知する方法](http://blog.kakakikikeke.tk/2014/04/jenkinsgmail.html)の手順に従い、「メールサーバの設定」と「ジョブ側の設定」を行ってください。これで、テスト失敗時にメールが送信されるようになります。
+メール通知を行うには、[Jenkinsでビルドが失敗したらGmailに通知する方法](https://kakakikikeke.blogspot.jp/2014/04/jenkinsgmail.html)の手順に従い、「メールサーバの設定」と「ジョブ側の設定」を行ってください。これで、テスト失敗時にメールが送信されるようになります。
 
 Slackへの通知を行うには、[Jenkinsのビルド結果をSlackに通知させる](http://qiita.com/unsoluble_sugar/items/a42795d108624fcd02d4)の手順に従いSlackとJenkinsの設定を行ってください。
 
