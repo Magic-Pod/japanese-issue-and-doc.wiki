@@ -33,7 +33,7 @@ Jenkinsと同じMac PCにMagic Pod Desktopを配置し、右クリックして�
 
 # 設定ファイルの編集
 
-[こちら](http://www.trident-qa.com/batch-test-run/#sec2_1)に従い、テスト実行に必要な設定ファイルmagic_pod_config.jsonを編集します。この際に、「xmlTestOutput」の値をtrueにします。これで、テスト結果が、Jenkinsが読み込むためのXMLファイルとして作業ディレクトリに出力されます。
+[こちら](https://www.trident-qa.com/magic-pod-batch-test-run/#sec2_1)に従い、テスト実行に必要な設定ファイルmagic_pod_config.jsonを編集します。この際に、「xmlTestOutput」の値をtrueにします。これで、テスト結果が、Jenkinsが読み込むためのXMLファイルとして作業ディレクトリに出力されます。
 
 # ビルド手順「シェルの実行」の追加
 
