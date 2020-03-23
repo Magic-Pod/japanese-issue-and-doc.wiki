@@ -39,7 +39,7 @@ Jenkinsと同じMac PCにMagic Pod Desktopを配置し、右クリックして�
 
 作成したJobの「設定」をクリックして設定画面に移動し、「ビルド手順の追加」から「シェルの実行」を選択して追加します(図3)。
 
-追加したら、「シェルスクリプト」の欄に`"<Magic Pod Desktop.app へのパス>/Contents/MacOS/Magic Pod Desktop" run --magic_pod_config=<magic_pod_config.jsonへのパス>`のようにスクリプトを記述します(図4)。
+追加したら、「シェルスクリプト」の欄に`"<Magic Pod Desktop.app へのパス>/Contents/MacOS/Magic Pod Desktop" run --magic_pod_config="<magic_pod_config.jsonへのパス>"`のようにスクリプトを記述します(図4)。
 
 ![「シェルの実行」の追加](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/AddShellExec.png)
 
