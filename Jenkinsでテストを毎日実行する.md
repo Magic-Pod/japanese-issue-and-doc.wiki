@@ -51,8 +51,7 @@ Jenkinsと同じMac PCにMagic Pod Desktopを配置し、右クリックして�
 
 # ビルド後の処理「JUnitテスト結果の集計」の追加
 
-同様に、 「ビルド後の処理」から「JUnitテスト結果の集計」を選んで追加し、図5のように「テスト結果XML」に`magic-pod-work/*.xml`と記述します(workDirを別の場所にしている場合は、その場所に応じたパスを指定してください)。
-
+同様に、 「ビルド後の処理」から「JUnitテスト結果の集計」を選んで追加し、図5のように「テスト結果XML」に`<magic_pod_config.jsonで指定したworkDirの場所>/*.xml`と記述します。一度もテストを実行していないと、赤文字でディレクトリが存在しないという警告が出ますが、一度テストを実施すればXMLが生成されてエラーが解消されるはずです。
 
 ![「JUnitテスト結果の集計」の設定](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/PostBuildsetting.png)
 
