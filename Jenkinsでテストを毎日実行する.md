@@ -33,7 +33,9 @@ Jenkinsと同じMac PCにMagic Pod Desktopを配置し、右クリックして�
 
 # 設定ファイルの編集
 
-[こちら](https://www.trident-qa.com/magic-pod-batch-test-run/#sec2_1)に従い、テスト実行に必要な設定ファイルmagic_pod_config.jsonを編集します。この際に、「xmlTestOutput」の値をtrueにします。これで、テスト結果が、Jenkinsが読み込むためのXMLファイルとして作業ディレクトリに出力されます。
+[こちら](https://www.trident-qa.com/magic-pod-batch-test-run/#sec2_1)に従い、テスト実行に必要な設定ファイルmagic_pod_config.jsonを編集します。
+- 「workDir」には、`<Jenkinsのワークスペース>/magic-pod-work`(例: /Users/user1/.jenkins/workspace/MagicPodJob/magic-pod-work)を指定すると良いでしょう。
+- 「xmlTestOutput」にはtrueを指定します。これで、テスト結果が、Jenkinsが読み込むためのXMLファイルとして作業ディレクトリに出力されます。
 
 # ビルド手順「シェルの実行」の追加
 
@@ -51,7 +53,7 @@ Jenkinsと同じMac PCにMagic Pod Desktopを配置し、右クリックして�
 
 # ビルド後の処理「JUnitテスト結果の集計」の追加
 
-同様に、 「ビルド後の処理」から「JUnitテスト結果の集計」を選んで追加し、図5のように「テスト結果XML」に`<magic_pod_config.jsonで指定したworkDirの場所>/*.xml`と記述します。一度もテストを実行していないと、赤文字でディレクトリが存在しないという警告が出ますが、一度テストを実施すればXMLが生成されてエラーが解消されるはずです。
+同様に、 「ビルド後の処理」から「JUnitテスト結果の集計」を選んで追加し、図5のように「テスト結果XML」に相対パスで`<workDirの場所>/*.xml`を指定します。一度もテストを実行していないと、赤文字でディレクトリが存在しないという警告が出ますが、一度テストを実施すればXMLが生成されてエラーが解消されるはずです。
 
 ![「JUnitテスト結果の集計」の設定](https://github.com/Magic-Pod/japanese-issue-and-doc/blob/master/wiki-images/PostBuildsetting.png)
 
