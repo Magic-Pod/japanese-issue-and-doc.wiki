@@ -1,1 +1,1 @@
-[Magic Pod](https://www.trident-qa.com/magic-pod-help/)
+[Magic Pod](https://support.magic-pod.com/hc/ja)
