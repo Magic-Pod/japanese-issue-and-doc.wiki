@@ -1,1 +1,1 @@
-[Magic Pod](https://support.magic-pod.com/hc/ja)
+[MagicPod](https://magic-pod.com)
